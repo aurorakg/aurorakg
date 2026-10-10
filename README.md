@@ -22,6 +22,6 @@ building [hero2](https://hero2.org): rewards for walking, biking and taking tran
 
 ## 📫 find me here
 
-- websites: [hero2.org](https://hero2.org) · [senseyliving.com](https://senseyliving.com)
 - x: [@aurorajuneee](https://x.com/aurorajuneee)
-- instagram: [@aurorajuneofficial](https://instagram.com/aurorajuneofficial) · [@hero2org](https://instagram.com/hero2org) · [@senseyliving](https://instagram.com/senseyliving)
+- instagram: [@aurorajuneofficial](https://instagram.com/aurorajuneofficial) · [@senseyliving](https://instagram.com/senseyliving) · [@hero2org](https://instagram.com/hero2org)
+- websites: [hero2.org](https://hero2.org) · [senseyliving.com](https://senseyliving.com)
