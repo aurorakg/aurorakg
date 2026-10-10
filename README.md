@@ -12,7 +12,7 @@ building [hero2](https://hero2.org): rewards for walking, biking and taking tran
   - piloted with uc berkeley students, backed by berkeley's big ideas and the haas seed fund
 - built parcel desk, a land and energy-siting platform for my family's company, aek global investments
 - building gridtwin, a power digital twin for ai data centers
-- launching sensi living, a podcast and community for highly sensitive people
+- launching [sensey living](https://senseyliving.com), a podcast and community for highly sensitive people
 - uc berkeley '25: psychology + conservation & resource studies
   - honors research on sustainable behavior change
 - licensed california real estate salesperson
@@ -22,5 +22,6 @@ building [hero2](https://hero2.org): rewards for walking, biking and taking tran
 
 ## 📫 find me here
 
-- website: [hero2.org](https://hero2.org)
-- instagram: [@hero2org](https://instagram.com/hero2org)
+- websites: [hero2.org](https://hero2.org) · [senseyliving.com](https://senseyliving.com)
+- x: [@aurorajuneee](https://x.com/aurorajuneee)
+- instagram: [@aurorajuneofficial](https://instagram.com/aurorajuneofficial) · [@hero2org](https://instagram.com/hero2org) · [@senseyliving](https://instagram.com/senseyliving)
